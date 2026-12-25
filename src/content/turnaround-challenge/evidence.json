@@ -1,0 +1,129 @@
+{
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": "EP1",
+      "kind": "free",
+      "type": "costTrend",
+      "title": "Cost trend",
+      "summary": "How each cost line has moved, as a share of revenue, compared with the previous month.",
+      "data": {
+        "lines": [
+          { "key": "purchasing", "label": "Purchasing (cost of goods)", "previous": 54000, "current": 62720, "previousPct": 54.0, "currentPct": 56.0, "shiftPpDisplayed": 2.0 },
+          { "key": "labour", "label": "Labour", "previous": 18000, "current": 19600, "previousPct": 18.0, "currentPct": 17.5, "shiftPpDisplayed": -0.5 },
+          { "key": "delivery", "label": "Delivery", "previous": 6500, "current": 8800, "previousPct": 6.5, "currentPct": 7.86, "shiftPpDisplayed": 1.36 },
+          { "key": "marketing", "label": "Marketing", "previous": 3500, "current": 3840, "previousPct": 3.5, "currentPct": 3.43, "shiftPpDisplayed": -0.07 },
+          { "key": "other", "label": "Other", "previous": 6000, "current": 6000, "previousPct": 6.0, "currentPct": 5.36, "shiftPpDisplayed": -0.64 }
+        ],
+        "total": { "previous": 88000, "current": 100960, "previousPct": 88.0, "currentPct": 90.14, "shiftPpDisplayed": 2.14 },
+        "otherSplit": { "fixed": 5608, "carrying": 392 },
+        "roundingNote": "Components are rounded and may not add exactly."
+      }
+    },
+    {
+      "id": "EP2",
+      "kind": "free",
+      "type": "deliveryLogs",
+      "title": "Delivery logs",
+      "summary": "Deliveries, driver capacity and the delivery cost build-up for the latest month.",
+      "data": {
+        "deliveries": 1792,
+        "capacity": 1600,
+        "overflow": 192,
+        "onTimePercentDisplayed": 89.29,
+        "deliveryCost": { "previous": 6500, "current": 8800 },
+        "fixedFleetCost": 6400,
+        "costPerOverflowDelivery": 12.5
+      }
+    },
+    {
+      "id": "EP3",
+      "kind": "free",
+      "type": "complaintLog",
+      "title": "Complaint log",
+      "summary": "Delivery complaints logged in the latest month, by type.",
+      "data": {
+        "label": "Historical snapshot at t=0",
+        "categories": [
+          { "key": "lateOrFailed", "label": "Late or failed deliveries", "count": 62 },
+          { "key": "wrongOrMissing", "label": "Wrong or missing items", "count": 20 },
+          { "key": "damaged", "label": "Damaged items", "count": 14 }
+        ],
+        "total": 96,
+        "previousTotal": 40,
+        "note": "These categories are historical. The simulation models only lateness-related complaints, as a total, using a simplified formula. It does not model the other categories, so you cannot test a recommendation about them here."
+      }
+    },
+    {
+      "id": "EP4",
+      "kind": "free",
+      "type": "competitorInfo",
+      "title": "Competitor information",
+      "summary": "Public information about the discount competitor.",
+      "data": {
+        "stores": 3,
+        "stapleIndex": 0.88,
+        "staplesCheaperAboutPct": 12,
+        "range": "narrow",
+        "offersDelivery": false
+      }
+    },
+    {
+      "id": "EP5",
+      "kind": "free",
+      "type": "salesMix",
+      "title": "Sales mix and price sensitivity",
+      "summary": "The share of revenue from staple products, and an estimate of how demand responds to price. The estimate is uncertain.",
+      "data": {
+        "staplesShareOfRevenue": 0.5,
+        "elasticity": { "estimate": -1.2, "low": -1.6, "high": -0.8, "uncertain": true }
+      }
+    },
+    {
+      "id": "EP6",
+      "kind": "free",
+      "type": "staffing",
+      "title": "Staffing",
+      "summary": "Labour cost per order, previous month and latest month.",
+      "data": {
+        "labourPerOrder": { "previous": 4.5, "current": 4.375 }
+      }
+    },
+    {
+      "id": "PAID-SURVEY",
+      "kind": "paid",
+      "type": "customerSurvey",
+      "title": "Customer survey",
+      "summary": "A survey of customers' main concerns.",
+      "data": {
+        "cost": 800,
+        "leadTimePeriods": 1,
+        "shares": { "reliability": 41, "price": 33, "range": 26 }
+      }
+    },
+    {
+      "id": "PAID-MYSTERY",
+      "kind": "paid",
+      "type": "mysteryShopping",
+      "title": "Mystery shopping",
+      "summary": "Findings from visits to the competitor's stores.",
+      "data": {
+        "cost": 600,
+        "leadTimePeriods": 1,
+        "finding": "Competitor staff hint that a promotion is coming."
+      }
+    },
+    {
+      "id": "PAID-PRICE",
+      "kind": "paid",
+      "type": "priceTest",
+      "title": "Price test",
+      "summary": "A controlled price test to measure how demand responds to price.",
+      "data": {
+        "cost": 1000,
+        "leadTimePeriods": 1,
+        "elasticity": { "estimate": -1.2, "plusMinus": 0.1 }
+      }
+    }
+  ]
+}

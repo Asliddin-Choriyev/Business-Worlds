@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "id": "turnaround-challenge",
+  "title": "The Turnaround Challenge",
+  "companyName": "GreenBasket Market",
+  "currency": "CU",
+  "brief": "You are the new general manager of GreenBasket Market, a regional retailer with home delivery. Over the last month revenue rose 12% but profit fell 8%. A discount competitor with three stores has opened in your area, delivery complaints are rising, and funds for investment are limited.",
+  "previousMonth": {
+    "orders": 4000,
+    "price": 25.0,
+    "cogs": 54000,
+    "unitCost": 13.5,
+    "labour": 18000,
+    "delivery": 6500,
+    "marketing": 3500,
+    "other": 6000
+  },
+  "start": {
+    "orders": 4480,
+    "price": 25.0,
+    "unitCost": 14.0,
+    "costs": {
+      "cogs": 62720,
+      "labour": 19600,
+      "delivery": 8800,
+      "marketing": 3840,
+      "otherFixed": 5608,
+      "carrying": 392
+    },
+    "operations": {
+      "deliveryShare": 0.4,
+      "deliveries": 1792,
+      "capacity": 1600,
+      "overflow": 192,
+      "fixedFleetCost": 6400,
+      "costPerOverflowDelivery": 12.5
+    },
+    "workforce": {
+      "storeStaff": 10,
+      "drivers": 4,
+      "labourPerHead": 1400
+    },
+    "stockUnits": 1120,
+    "carryingRate": 0.025,
+    "cash": 25000,
+    "fund": 12000,
+    "csat": 68,
+    "previousCsat": 76,
+    "competitor": {
+      "stores": 3,
+      "stapleIndex": 0.88
+    },
+    "ourStapleIndex": 1.0,
+    "stapleShareOfRevenue": 0.5,
+    "driftIndex": 1.0
+  }
+}
